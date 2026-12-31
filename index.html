@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>สวัสดีปีใหม่ 2027</title>
+  <meta name="claude:search" content="A looping 15 second new year animation drawn entirely in small round ASCII characters. Three anime style friends stand by a river at night with fireworks, sky lanterns and the year 2027. Tap or click anywhere to launch a firework." />
+  <meta name="description" content="เพื่อนสามคนดูพลุปีใหม่ริมแม่น้ำ วาดด้วยตัวอักษรกลม ๆ ทั้งภาพ" />
+  <meta name="theme-color" content="#04060f" />
+  <style>
+    html, body { height: 100%; margin: 0; background: #04060f; overflow: hidden; }
+    canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: crosshair; touch-action: none; }
+    #sub {
+      position: fixed; left: 0; right: 0; bottom: 5vh; text-align: center; pointer-events: none; opacity: 0;
+      font: 700 clamp(22px, 4.4vh, 44px)/1.3 "Leelawadee UI", "Noto Sans Thai", Thonburi, sans-serif; color: #fff;
+      text-shadow: 0 0 5px #10142c, 0 0 5px #10142c, 0 2px 5px #10142c, 0 0 22px #ff9f43;
+    }
+    #tip {
+      position: fixed; right: 14px; top: 12px; pointer-events: none; transition: opacity 1s;
+      font: 12px "Leelawadee UI", "Noto Sans Thai", sans-serif; color: #ffffffa0;
+    }
+    @media (pointer: coarse) { #tip .key { display: none; } }
+  </style>
+</head>
+<body>
+  <canvas id="view" aria-label="three anime friends watching new year fireworks, drawn in ascii"></canvas>
+  <div id="sub">สวัสดีปีใหม่ 2027</div>
+  <div id="tip">แตะหรือคลิก = จุดพลุ<span class="key"> · D = ความละเอียด · space = หยุด · R = เริ่มใหม่ · H = ซ่อนข้อความนี้</span></div>
+  <script src="fireworks.js"></script>
+  <script src="friends.js"></script>
+  <script src="scene.js"></script>
+</body>
+</html>
